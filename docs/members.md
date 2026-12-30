@@ -6,7 +6,7 @@ Thank you all!
 | Who | When | What |
 | ---- | ---- | ---- |
 | [`AparajithaRamesh`](https://github.com/AparajithaRamesh) | 2019-2020 | Drakkar: the player, shelters, food and environment |
-| [`azereuz`](https://github.com/azereuz) | 2019-2020 | Drakkar: projectiles and how the game looks |
+| `azereuz` | 2019-2020 | Drakkar: projectiles and how the game looks |
 | [`Clemcarle`](https://github.com/Clemcarle) | 2021 | Drakkar: the game logic, food and keys |
 | `DeadParrot69` | 2020 | Drakkar: the environment |
 | [`decommandpro`](https://github.com/decommandpro) | 2021-2022 | Drakkar: the game logic and sounds |
