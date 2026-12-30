@@ -14,6 +14,8 @@ Active team members have their own git branch (whatever a git branch is :-) ),
 so [the README of Drakkar](https://github.com/tresinformal/drakkar#drakkar)
 gives a nice overview of all team members.
 
+See [the members](members.md) for everyone that made our games.
+
 ## Do I need to know C++ before joining?
 
 Nope, the team will teach you.

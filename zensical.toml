@@ -16,6 +16,10 @@ extra_css = [
 
 nav = [
   { "Start" = "README.md" },
+  { "About us" = [
+    { "Name and history" = "about.md" },
+    { "Members" = "members.md" },
+  ] },
   { "Join" = "join.md" },
   { "FAQ" = "faq.md" },
   { "Games" = "games.md" },

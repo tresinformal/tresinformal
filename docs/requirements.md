@@ -19,9 +19,9 @@ Its proof links to what shows this, or is '-' if there is none yet.
 | ---- | ------------- | -------- | ------- |
 | R2.1 | The website is about the team. What is only about one game is at the website of that game | Done | [1](games.md) |
 | R2.2 | The goal of the tresinformal website is to inform the reader about tresinformal | Done | [1](README.md), [2](faq.md) |
-| R2.3 | The website describes the story behind the name tresinformal | To do | - |
-| R2.4 | The website describes the history of tresinformal | To do | - |
-| R2.5 | The website gives proper glory to the current and past members of tresinformal | To do | - |
+| R2.3 | The website describes the story behind the name tresinformal | Done | [1](about.md#the-name) |
+| R2.4 | The website describes the history of tresinformal | Done | [1](about.md#history) |
+| R2.5 | The website gives proper glory to the current and past members of tresinformal | Done | [1](members.md) |
 
 ## 3. Setup
 

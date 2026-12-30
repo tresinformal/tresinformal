@@ -1,11 +1,13 @@
 Drakkar
 GPL
+Groningen
 Medior
 README
 Richel
 Roadmap
 SFML
 Stefano
+TRES
 Tiso
 Zensical
 com
