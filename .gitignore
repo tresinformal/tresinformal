@@ -1,0 +1,5 @@
+# Generated when building the website
+site/
+
+# Generated when checking the spelling
+wordlist.dic
