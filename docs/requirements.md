@@ -18,11 +18,13 @@ Its proof links to what shows this, or is '-' if there is none yet.
 | ID | Requirement | Status | Proof |
 | ---- | ------------- | -------- | ------- |
 | R2.1 | The website is about the team. What is only about one game is at the website of that game | Done | [1](games.md) |
+| R2.2 | The goal of the tresinformal website is to inform the reader about tresinformal | Done | [1](README.md), [2](faq.md) |
 
 ## 3. Setup
 
 | ID | Requirement | Status | Proof |
 | ---- | ------------- | -------- | ------- |
 | R3.1 | The website is made with [Zensical](https://zensical.org/) | Done | [1](https://github.com/tresinformal/tresinformal/blob/main/zensical.toml) |
+| R3.2 | The tresinformal website has the tresinformal logo as its logo | Done | [1](pics/tresinformal_logo.png), [2](https://github.com/tresinformal/tresinformal/blob/main/zensical.toml) |
 | R3.3 | The website is deployed to GitHub Pages by GitHub Actions | Done | [1](https://github.com/tresinformal/tresinformal/blob/main/.github/workflows/create_zensical_website.yaml) |
 | R3.4 | The links, Markdown and spelling are checked by GitHub Actions | Done | [1](https://github.com/tresinformal/tresinformal/tree/main/.github/workflows) |

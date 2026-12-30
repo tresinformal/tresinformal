@@ -35,8 +35,8 @@ palette.scheme = "slate"
 palette.primary = "black"
 palette.accent = "amber"
 
-favicon = "pics/logo.svg"
-logo = "pics/logo.svg"
+favicon = "pics/tresinformal_logo.png"
+logo = "pics/tresinformal_logo.png"
 
 # https://zensical.org/docs/setup/language/
 language = "en"

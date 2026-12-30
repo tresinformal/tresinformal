@@ -69,3 +69,15 @@
   display: block;
   width: 100%;
 }
+
+/* The tresinformal logo is black on white: make it big enough to read */
+.md-header__button.md-logo {
+  margin: 0.1rem;
+  padding: 0.2rem;
+}
+
+.md-header__button.md-logo img {
+  width: auto;
+  height: 1.9rem;
+  border-radius: 0.2rem;
+}
