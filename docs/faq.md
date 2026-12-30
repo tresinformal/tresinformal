@@ -1,8 +1,12 @@
 # FAQ
 
-## I want to join the team. What must I do?
+## What is the goal of tresinformal?
 
-See [Join the team](join.md).
+To practice best practices in AI-powered or regular collaborative software development in an informal way.
+
+## Do I need to use AI?
+
+No, but you are allowed to. The goal is to find out how this new feature of software development affects us.
 
 ## Who is in the team?
 
@@ -25,6 +29,10 @@ we trust/hope you do something useful/fun :-)
 ## Do I need to work on the game in my free time?
 
 Nope, there is no 'homework': we work only when we can and want to.
+
+## I want to join the team. What must I do?
+
+See [Join the team](join.md).
 
 ## How to contact the team?
 
