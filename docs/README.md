@@ -1,6 +1,6 @@
 # tresinformal
 
-![Three dragons](pics/three_dragons.png){ .hero }
+![A code editor and a terminal](pics/editor_and_terminal.svg){ .hero }
 
 tresinformal is a team that develops video games,
 informally and professionally.

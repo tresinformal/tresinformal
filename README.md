@@ -13,7 +13,7 @@ The [tresinformal homepage](https://tresinformal.github.io/tresinformal/).
 
 tresinformal is a team that develops video games, informally and professionally.
 
-![Three dragons](docs/pics/three_dragons.png)
+![A code editor and a terminal](docs/pics/editor_and_terminal.svg)
 
 - [Join the team](docs/join.md)
 - [FAQ](docs/faq.md)

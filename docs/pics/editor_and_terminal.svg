@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="19">
+<title>A code editor with a test, and a terminal in which the tests pass</title>
+<rect x="2" y="2" width="500" height="326" rx="10" fill="#1b2130" stroke="#37425a" stroke-width="2"/>
+<path d="M2 42h500" stroke="#37425a" stroke-width="2"/>
+<text x="22" y="28" font-size="16" fill="#7f8ba3">is_prime.cpp</text>
+<text x="42" y="78" text-anchor="end" fill="#55617a">1</text>
+<text x="62" y="78" xml:space="preserve"><tspan fill="#7f8ba3">// Test-driven development</tspan></text>
+<text x="42" y="110" text-anchor="end" fill="#55617a">2</text>
+<text x="62" y="110" xml:space="preserve"><tspan fill="#6cb8ff">assert</tspan><tspan fill="#e6ebf5">(!</tspan><tspan fill="#6cb8ff">is_prime</tspan><tspan fill="#e6ebf5">(</tspan><tspan fill="#c9a6ff">0</tspan><tspan fill="#e6ebf5">));</tspan></text>
+<text x="42" y="142" text-anchor="end" fill="#55617a">3</text>
+<text x="62" y="142" xml:space="preserve"><tspan fill="#6cb8ff">assert</tspan><tspan fill="#e6ebf5">(</tspan><tspan fill="#6cb8ff">is_prime</tspan><tspan fill="#e6ebf5">(</tspan><tspan fill="#c9a6ff">2</tspan><tspan fill="#e6ebf5">));</tspan></text>
+<text x="42" y="174" text-anchor="end" fill="#55617a">4</text>
+<text x="42" y="206" text-anchor="end" fill="#55617a">5</text>
+<text x="62" y="206" xml:space="preserve"><tspan fill="#ff8f6b">bool </tspan><tspan fill="#6cb8ff">is_prime</tspan><tspan fill="#e6ebf5">(</tspan><tspan fill="#ff8f6b">const int </tspan><tspan fill="#e6ebf5">x)</tspan></text>
+<text x="42" y="238" text-anchor="end" fill="#55617a">6</text>
+<text x="62" y="238" xml:space="preserve"><tspan fill="#e6ebf5">{</tspan></text>
+<text x="42" y="270" text-anchor="end" fill="#55617a">7</text>
+<text x="62" y="270" xml:space="preserve"><tspan fill="#ff8f6b">  return </tspan><tspan fill="#e6ebf5">x == </tspan><tspan fill="#c9a6ff">2</tspan><tspan fill="#e6ebf5">;</tspan></text>
+<text x="42" y="302" text-anchor="end" fill="#55617a">8</text>
+<text x="62" y="302" xml:space="preserve"><tspan fill="#e6ebf5">}</tspan></text>
+<rect x="522" y="2" width="436" height="326" rx="10" fill="#1b2130" stroke="#37425a" stroke-width="2"/>
+<path d="M522 42h436" stroke="#37425a" stroke-width="2"/>
+<text x="542" y="28" font-size="16" fill="#7f8ba3">terminal</text>
+<text x="542" y="78" xml:space="preserve"><tspan fill="#7f8ba3">$ </tspan><tspan fill="#e6ebf5">git checkout -b my_first_test</tspan></text>
+<text x="542" y="110" xml:space="preserve"><tspan fill="#7f8ba3">$ </tspan><tspan fill="#e6ebf5">make</tspan></text>
+<text x="542" y="142" xml:space="preserve"><tspan fill="#7f8ba3">$ </tspan><tspan fill="#e6ebf5">./game_test</tspan></text>
+<text x="542" y="174" xml:space="preserve"><tspan fill="#a5d174">All tests pass</tspan></text>
+<text x="542" y="206" xml:space="preserve"><tspan fill="#7f8ba3">$ </tspan><tspan fill="#e6ebf5">git push</tspan></text>
+<text x="542" y="238" xml:space="preserve"><tspan fill="#7f8ba3">$ </tspan></text>
+<rect x="566" y="222" width="11" height="21" fill="#ffb454"/>
+</svg>

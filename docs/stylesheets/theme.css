@@ -1,76 +1,71 @@
-/* The theme of the website matches the game Drakkar: a black background,
-   its dragon and the colors of the three players */
+/* The theme of the website is that of a code editor and a terminal */
 
 :root {
-  --dragon-red: #ff4b3e;
-  --dragon-green: #35c759;
-  --dragon-blue: #4d8dff;
+  --editor-background: #141924;
+  --editor-panel: #1b2130;
+  --editor-border: #37425a;
+  --editor-text: #e6ebf5;
+  --editor-comment: #8d99b1;
+  --editor-function: #6cb8ff;
+  --terminal-prompt: #ffb454;
 }
 
 [data-md-color-scheme="slate"][data-md-color-primary="black"] {
-  --md-primary-fg-color: #000000;
-  --md-default-bg-color: #000000;
-  --md-default-fg-color: #ffffff;
-  --md-default-fg-color--light: #d0d0d0;
-  --md-default-fg-color--lighter: #808080;
-  --md-default-fg-color--lightest: #404040;
-  --md-typeset-color: #ffffff;
-  --md-typeset-a-color: #6fa3ff;
-  --md-code-bg-color: #202020;
-  --md-footer-bg-color: #000000;
-  --md-footer-bg-color--dark: #000000;
+  --md-primary-fg-color: var(--editor-panel);
+  --md-accent-fg-color: var(--terminal-prompt);
+  --md-default-bg-color: var(--editor-background);
+  --md-default-fg-color: var(--editor-text);
+  --md-default-fg-color--light: #b4bfd3;
+  --md-default-fg-color--lighter: var(--editor-comment);
+  --md-default-fg-color--lightest: var(--editor-border);
+  --md-typeset-color: var(--editor-text);
+  --md-typeset-a-color: var(--editor-function);
+  --md-code-bg-color: var(--editor-panel);
+  --md-footer-bg-color: var(--editor-panel);
+  --md-footer-bg-color--dark: var(--editor-panel);
 }
 
-/* The three players, below the header and above the footer */
+/* The bars of the editor */
 .md-header {
-  background-color: #000000;
-  border-bottom: 5px solid;
-  border-image: linear-gradient(to right,
-    var(--dragon-red) 33.3%, var(--dragon-green) 33.3% 66.6%, var(--dragon-blue) 66.6%) 1;
+  background-color: var(--editor-panel);
+  border-bottom: 1px solid var(--editor-border);
+  box-shadow: none;
 }
 
 .md-footer {
-  border-top: 5px solid;
-  border-image: linear-gradient(to right,
-    var(--dragon-red) 33.3%, var(--dragon-green) 33.3% 66.6%, var(--dragon-blue) 66.6%) 1;
+  border-top: 1px solid var(--editor-border);
 }
 
-/* The headings have the colors of the three players */
-.md-typeset h1 {
-  color: var(--dragon-red);
-}
-
-.md-typeset h2 {
-  color: var(--dragon-green);
-}
-
+/* Headings are in the font of code */
+.md-header__title,
+.md-typeset h1,
+.md-typeset h2,
 .md-typeset h3 {
-  color: var(--dragon-blue);
+  font-family: var(--md-code-font-family, monospace);
+  letter-spacing: -0.02em;
 }
 
-/* A dragon before the title of each page */
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3 {
+  color: var(--editor-text);
+  font-weight: 700;
+}
+
+/* The title of each page is typed at a terminal's prompt */
 .md-typeset h1::before {
-  content: "";
-  display: inline-block;
-  width: 1.3em;
-  height: 1.3em;
-  margin-right: 0.3em;
-  vertical-align: middle;
-  background: currentcolor;
-  mask: url("../pics/dragon.png") center / contain no-repeat;
+  content: ">" / "";
+  margin-right: 0.5em;
+  color: var(--terminal-prompt);
 }
 
 .md-typeset .md-button--primary {
-  background-color: var(--dragon-green);
-  border-color: var(--dragon-green);
-  color: #000000;
+  background-color: var(--terminal-prompt);
+  border-color: var(--terminal-prompt);
+  color: var(--editor-background);
 }
 
 .md-typeset img.hero {
   display: block;
   width: 100%;
-  height: 18rem;
-  object-fit: cover;
-  object-position: center 20%;
-  border-radius: 0.4rem;
 }

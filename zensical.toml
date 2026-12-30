@@ -9,7 +9,7 @@ extra_javascript = [
   "javascripts/goatcounter.js",
 ]
 
-# The theme with the colors and dragon of Drakkar, the team's game
+# The computer/software theme, with the looks of a code editor and a terminal
 extra_css = [
   "stylesheets/theme.css",
 ]
@@ -33,10 +33,10 @@ nav = [
 variant = "classic"
 palette.scheme = "slate"
 palette.primary = "black"
-palette.accent = "green"
+palette.accent = "amber"
 
-favicon = "pics/favicon.png"
-logo = "pics/dragon.png"
+favicon = "pics/logo.svg"
+logo = "pics/logo.svg"
 
 # https://zensical.org/docs/setup/language/
 language = "en"
