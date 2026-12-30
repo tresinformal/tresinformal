@@ -26,5 +26,5 @@ Its proof links to what shows this, or is '-' if there is none yet.
 | ---- | ------------- | -------- | ------- |
 | R3.1 | The website is made with [Zensical](https://zensical.org/) | Done | [1](https://github.com/tresinformal/tresinformal/blob/main/zensical.toml) |
 | R3.2 | The setup follows that of [Amino Acid Fighter](https://richelbilderbeek.github.io/AminoAcidFighter/) | Done | [1](https://github.com/tresinformal/tresinformal/blob/main/zensical.toml) |
-| R3.3 | The website is deployed to GitHub Pages by GitHub Actions | To do | [1](https://github.com/tresinformal/tresinformal/blob/main/.github/workflows/create_zensical_website.yaml) |
+| R3.3 | The website is deployed to GitHub Pages by GitHub Actions | Done | [1](https://github.com/tresinformal/tresinformal/blob/main/.github/workflows/create_zensical_website.yaml) |
 | R3.4 | The links, Markdown and spelling are checked by GitHub Actions | To do | [1](https://github.com/tresinformal/tresinformal/tree/main/.github/workflows) |
