@@ -22,6 +22,7 @@ Its proof links to what shows this, or is '-' if there is none yet.
 | R2.3 | The website describes the story behind the name tresinformal | Done | [1](about.md#the-name) |
 | R2.4 | The website describes the history of tresinformal | Done | [1](about.md#history) |
 | R2.5 | The website gives proper glory to the current and past members of tresinformal | Done | [1](members.md) |
+| R2.6 | The website shows how to join the tresinformal Discord server | Done | [1](faq.md#how-is-discord-used), [2](join.md#contact-us) |
 
 ## 3. Setup
 
