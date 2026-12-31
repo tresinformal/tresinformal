@@ -17,6 +17,7 @@ To join the team, you will need:
 Just contact one of the members:
 
 - Send Richel (or any team member) an email: <rjcbilderbeek@gmail.com>
+- [Join the `tresinformal` Discord server](https://discord.gg/uaDtSUHxZj) and say hi
 - Send Richel (or any team member) a Discord Friend Request: `richelbilderbeek`
 - Post at the GitHub Issue
   [Become a tresinformal team member](https://github.com/tresinformal/drakkar/issues/1)

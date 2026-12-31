@@ -53,8 +53,10 @@ See [Contact us](join.md#contact-us).
 
 We develop our game, while chatting on Discord.
 
-To join, send Richel (or any team member) a Discord Friend Request: `richelbilderbeek`.
-He/she will add you to the `tresinformal` Discord server.
+To join, [click here to join the `tresinformal` Discord server](https://discord.gg/uaDtSUHxZj).
+
+If that does not work, send Richel (or any team member) a Discord Friend Request: `richelbilderbeek`.
+He/she will add you to the server.
 
 Our Discord server has mostly obvious rules that follow from the categories:
 
