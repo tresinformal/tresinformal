@@ -10,7 +10,8 @@ You do not need to know how to program: the team will teach you.
 
 ## What we do
 
-- We make a game together: [Drakkar](games.md#drakkar)
+- We make [games](games.md) together
+- We decide together: we will [vote on our next project](faq.md#what-will-be-our-next-project)
 - We learn from each other, whatever [level](developer_levels.md) you have
 - We practice how to develop software in a team,
   such as [test-driven development](how_to_tdd.md)

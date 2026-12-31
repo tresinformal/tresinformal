@@ -4,6 +4,15 @@
 
 To practice best practices in AI-powered or regular collaborative software development in an informal way.
 
+## What will be our next project?
+
+We do not know yet: we will vote on it.
+
+In the invitation of December 2026, Richel suggested to continue with
+[Drakkar](games.md#drakkar). He was wrong to do so:
+he should have been more democratic.
+Drakkar may still be our next project, but only if the team votes for it.
+
 ## Do I need to use AI?
 
 No, but you are allowed to. The goal is to find out how this new feature of software development affects us.

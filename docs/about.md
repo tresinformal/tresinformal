@@ -17,7 +17,7 @@ The name tresinformal is a mix of '[TRES](https://www.rug.nl/research/gelifes/tr
 | September 2023 | The team starts with its second game, [Basketball](games.md#basketball) |
 | March 2024 | The last change to Basketball |
 | November 2024 | A repository is created for [the next, yet unknown, project](https://github.com/tresinformal/next_project). It is not used |
-| December 2026 | All members are invited to start again, to continue with Drakkar |
+| December 2026 | All members are invited to start again. We will [vote on our next project](faq.md#what-will-be-our-next-project) |
 
 ## The people
 
