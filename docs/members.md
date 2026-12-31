@@ -8,7 +8,6 @@ Thank you all!
 | [`AparajithaRamesh`](https://github.com/AparajithaRamesh) | 2019-2020 | Drakkar: the player, shelters, food and environment |
 | `azereuz` | 2019-2020 | Drakkar: projectiles and how the game looks |
 | [`Clemcarle`](https://github.com/Clemcarle) | 2021 | Drakkar: the game logic, food and keys |
-| `DeadParrot69` | 2020 | Drakkar: the environment |
 | [`decommandpro`](https://github.com/decommandpro) | 2021-2022 | Drakkar: the game logic and sounds |
 | [`EvoLandEco`](https://github.com/EvoLandEco) | 2022 | Drakkar: the scoring board, the timer and being invulnerable after being eaten |
 | [`inesdaras`](https://github.com/inesdaras) | 2021 | Drakkar: the shape of the player, enemies and food |
@@ -39,6 +38,7 @@ Thank you all!
 | [`sergiogonmoll`](https://github.com/sergiogonmoll) | 2021 | Drakkar: keys |
 | [`swom`](https://github.com/swom) | 2019-2023 | Drakkar: the game logic, the player, how the game looks and how it is built |
 | [`TheoPannetier`](https://github.com/TheoPannetier) | 2021-2024 | Drakkar: the game logic, the menu and the options. Basketball: the first version and the players |
+| [`TimoVE9000`](https://github.com/TimoVE9000) | 2020 | Drakkar: the environment |
 | [`TimTemizyuerek`](https://github.com/TimTemizyuerek) | 2019 | Drakkar: the shape of the player and the environment |
 | `Tingvall` | 2021 | Drakkar: getting the game to work on Mac |
 | [`tzina97`](https://github.com/tzina97) | 2021 | Drakkar: the game logic and keys |
